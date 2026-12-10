@@ -12,6 +12,7 @@ import { createNativeStackNavigator } from '@react-navigation/native-stack';
 
 const Stack = createNativeStackNavigator();
 
+// REUSABLE BUTTON
 function ActionButton({ title, onPress }) {
   return (
     <Pressable
@@ -28,7 +29,6 @@ function ActionButton({ title, onPress }) {
 function HomeScreen({ navigation }) {
   return (
     <ScrollView contentContainerStyle={styles.container}>
-
       <Text style={styles.logo}>SIGHTMATE AI</Text>
 
       <Text style={styles.welcome}>
@@ -53,7 +53,6 @@ function HomeScreen({ navigation }) {
         title="Settings"
         onPress={() => navigation.navigate('Settings')}
       />
-
     </ScrollView>
   );
 }
@@ -63,12 +62,13 @@ function ReadTextScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.screenTitle}>Read Text</Text>
+
       <Text style={styles.description}>
-        This feature will help users read printed and written text aloud.
+        This feature will help users capture printed or written text
+        and listen to it through voice.
       </Text>
-      <Text style={styles.note}>
-        Coming Soon!
-      </Text>
+
+      <Text style={styles.note}>Coming Soon!</Text>
     </View>
   );
 }
@@ -78,12 +78,13 @@ function IdentifyObjectsScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.screenTitle}>Identify Objects</Text>
+
       <Text style={styles.description}>
-        This feature will help users identify objects around them.
+        This feature will help users identify objects around them
+        using their phone camera.
       </Text>
-      <Text style={styles.note}>
-        Coming Soon!
-      </Text>
+
+      <Text style={styles.note}>Coming Soon!</Text>
     </View>
   );
 }
@@ -93,12 +94,12 @@ function SettingsScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.screenTitle}>Settings</Text>
+
       <Text style={styles.description}>
-        Manage your app preferences and accessibility options here.
+        App settings and accessibility preferences will be available here.
       </Text>
-      <Text style={styles.note}>
-        Coming Soon!
-      </Text>
+
+      <Text style={styles.note}>Coming Soon!</Text>
     </View>
   );
 }
@@ -113,12 +114,14 @@ export default function App() {
             backgroundColor: '#123B5D',
           },
           headerTintColor: '#FFFFFF',
+          headerTitleStyle: {
+            fontWeight: 'bold',
+          },
           contentStyle: {
             backgroundColor: '#F4F8FB',
           },
         }}
       >
-
         <Stack.Screen
           name="Home"
           component={HomeScreen}
@@ -139,7 +142,6 @@ export default function App() {
           name="Settings"
           component={SettingsScreen}
         />
-
       </Stack.Navigator>
     </NavigationContainer>
   );
@@ -147,7 +149,6 @@ export default function App() {
 
 // DESIGN
 const styles = StyleSheet.create({
-
   container: {
     flexGrow: 1,
     justifyContent: 'center',
@@ -191,6 +192,7 @@ const styles = StyleSheet.create({
     fontSize: 18,
     color: '#176B87',
     marginTop: 15,
+    textAlign: 'center',
   },
 
   button: {
@@ -209,5 +211,4 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     color: '#FFFFFF',
   },
-
 });

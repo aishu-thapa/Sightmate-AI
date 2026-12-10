@@ -7,18 +7,40 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Allow SIGHTMATE AI to recognize your speech.",
+        "NSMicrophoneUsageDescription": "Allow SIGHTMATE AI to access your microphone."
+      }
     },
     "android": {
+      "package": "com.tancodezp.sightmateai",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Allow SIGHTMATE AI to access your microphone.",
+          "speechRecognitionPermission": "Allow SIGHTMATE AI to recognize your speech."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "8763438b-bfac-4ab2-aefc-0b0cca75c900"
+      }
     }
   }
 }
