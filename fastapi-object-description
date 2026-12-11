@@ -1,0 +1,27 @@
+from fastapi import FastAPI
+from pydantic import BaseModel
+
+app = FastAPI(title="Object Description API")
+
+
+# Home route
+@app.get("/")
+def home():
+    return {
+        "message": "Object Description API is running successfull!"}
+
+        
+# Input data structure
+class ObjectInput(BaseModel):
+    object: str
+    color: str
+
+
+# Describe route
+@app.post("/describe")
+def describe_object(data: ObjectInput):
+    description = f"This is a {data.color.lower()} {data.object.lower()}."
+
+    return {
+        "description": description
+    }
