@@ -1,9 +1,9 @@
-# 1. Introduction to FastAPI
+#SIGHTMATE AI
+## 1. Introduction to FastAPI
 FastAPI is a modern, high-performance Python framework used to develop APIs. It helps connect the mobile application with the backend system and allows data to be sent and received between them.
 
-## Applications in SightMate AI:
-
-## Developing the backend API.
+### Applications in SightMate AI:
+ Developing the backend API.
 
 Receiving object information from the mobile application.
 
@@ -13,7 +13,7 @@ Generating simple descriptions of detected objects.
 
 Connecting the application with future AI and computer vision models.
 
-2. FastAPI Project Setup
+###2. FastAPI Project Setup
 A basic FastAPI project is created to test the backend functionality of SightMate AI.
 
 Technologies Required:
@@ -46,7 +46,7 @@ Start the FastAPI server.
 
 Test the endpoints using Swagger documentation.
 
-3. Creating the Home Route (/)
+###3. Creating the Home Route (/)
 The home route is used to check whether the FastAPI server is running successfully.
 
 Endpoint:
@@ -68,7 +68,7 @@ Confirms that the backend is running.
 
 Provides a simple welcome message.
 
-4. Creating the Object Description Route (/describe)
+###4. Creating the Object Description Route (/describe)
 The /describe route is a POST API that receives sample object information and returns a simple sentence describing the objects.
 
 This is an initial backend prototype for the future object-recognition feature.
@@ -101,7 +101,7 @@ Generates a simple description.
 
 Provides a foundation for future AI integration.
 
-5. FastAPI Implementation
+###5. FastAPI Implementation
 The following Python code is used to create the basic backend prototype.
 
 File Name: main.py
@@ -151,7 +151,7 @@ def describe_objects(data: ObjectData):
     return {
         "description": description
     }
-6. Running the FastAPI Server
+###6. Running the FastAPI Server
 After creating the Python file, install the required packages.
 
 Installation Command:
@@ -170,7 +170,7 @@ http://127.0.0.1:8000
 
 The welcome message confirms that the backend is working.
 
-7. API Testing Using Swagger Documentation
+###7. API Testing Using Swagger Documentation
 FastAPI provides an automatic interactive API documentation interface called Swagger UI.
 
 Swagger URL:
@@ -226,7 +226,7 @@ json
 {
   "description": "The detected objects are person, car and chair."
 }
-8. GitHub Repository Upload
+###8. GitHub Repository Upload
 GitHub is used to store and manage the source code of the SightMate AI backend prototype.
 
 Implementation Steps:
@@ -266,7 +266,7 @@ requirements.txt
 text
 fastapi
 uvicorn
-9. Practical Testing Screenshots
+###9. Practical Testing Screenshots
 The following screenshots should be captured after running the application successfully.
 
 Screenshot
@@ -299,7 +299,7 @@ GitHub repository containing project files
 
 Note: These are the screenshots to capture during actual testing, not pre-generated proof of execution.
 
-10. Expected Outcome
+###10. Expected Outcome
 The FastAPI prototype is expected to provide a working backend for SightMate AI.
 
 The prototype will:
@@ -318,7 +318,7 @@ Store the backend source code in a GitHub repository.
 
 This prototype does not perform actual object detection. It uses manually provided sample object names. Actual AI-based object recognition can be integrated in future development.
 
-11. Conclusion
+###11. Conclusion
 The initial backend prototype of SightMate AI is developed using FastAPI and Python.
 
 The home route verifies server availability, while the /describe endpoint accepts sample object data and generates simple descriptions.
@@ -327,7 +327,7 @@ Swagger UI is used to test both endpoints, and GitHub is used for source code ma
 
 This practical implementation provides a foundation for integrating future AI-based object recognition and voice assistance features into SightMate AI.
 
-References
+## References
 FastAPI Documentation: https://fastapi.tiangolo.com/ 
 
 Python Documentation: https://docs.python.org/3/ 
