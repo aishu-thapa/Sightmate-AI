@@ -1,9 +1,9 @@
-1. Introduction to FastAPI
+# 1. Introduction to FastAPI
 FastAPI is a modern, high-performance Python framework used to develop APIs. It helps connect the mobile application with the backend system and allows data to be sent and received between them.
 
-Applications in SightMate AI:
+##Applications in SightMate AI:
 
-Developing the backend API.
+##Developing the backend API.
 
 Receiving object information from the mobile application.
 
